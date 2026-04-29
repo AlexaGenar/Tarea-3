@@ -1,9 +1,9 @@
 {
   "compilerOptions": {
-    "target": "es5",
+    "target": "esnext",
     "module": "esnext",
-    "baseUrl": "./",
-    "moduleResolution": "node",
+    "baseUrl": ".",
+    "moduleResolution": "node10",
     "paths": {
       "@/*": [
         "src/*"
@@ -13,7 +13,8 @@
       "esnext",
       "dom",
       "dom.iterable",
-      "scripthost"
-    ]
+      "scriptHost"
+    ],
+     "ignoreDeprecations": "6.0"
   }
 }
